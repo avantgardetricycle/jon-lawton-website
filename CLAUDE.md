@@ -4,6 +4,8 @@ Musician site for Jon Lawton (jonlawton.net). Prefer small content, copy, and st
 
 `index.html` is the homepage (~4MB because images and videos are inlined as base64). `about.html` is the long-form About page. `contact.html` is booking and press contact. `music.html` is the catalog, videos, and liner-notes page. `shows.html` is the dates and recent-stops page. Edit surgically. Do not rewrite whole files.
 
+New images go in `images/` (photos Jon sends through Tend land in `images/uploads/`). Reference them by path; never inline new media as base64. Never create a top-level `public/` folder: Vercel would then serve only that folder.
+
 ## Locked-in look
 
 Do not casually revert these. They are the current client defaults on `<html>`:
